@@ -11,7 +11,7 @@ window.COOKBOOK_ADMIN_SECRETS = {
   "version": 1,
   "username": "MTAKZ",
   "iterations": 600000,
-  "salt": "TaUNFnq+sPwT8x0HNWUV6Q==",
-  "iv": "DGmouKp1b/5lrX1k",
-  "ciphertext": "IRrpPjmKaDpSr07nfH3pGO98jdO9N35hadglG2DOxITMZz4LSa8DQ/0QBgFht9/lwqw/cBv8JHOz8GxscUai6bfAFySl8ydGecnAtlXCsar0Hn0Bbz7WLXe2sTqCgRpNXlVISMS8G1+Z3Ewj6A=="
+  "salt": "Fsltm/91bL0RIn/Ut4jW8A==",
+  "iv": "UvHTlPyo8rH5ujaY",
+  "ciphertext": "7cBivWOYZFWhmnw2G3Sva3UVxKJGW3SKRClhkDox84GzYJvdZKhp6a5+tIC2olOofH5vLQk8UJn2m4Lu8mXrwa3h0iIYoTy/4jn9ne2zbDAwqHtQQyIPOktkLjAkavBUWuHKHmsTfPclH7EkvA=="
 };
