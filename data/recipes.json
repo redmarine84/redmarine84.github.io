@@ -1,5 +1,44 @@
 [
   {
+    "id": "259b7a40-9a49-42d2-aeeb-c3c26e50ad74",
+    "title": "Chewy Chocolate Chip Cookies",
+    "category": "Dessert",
+    "prepTime": "15 minutes",
+    "cookTime": "13 minutes",
+    "servings": "16 XL or 20 Med Cookies",
+    "source": "Tim",
+    "image": "images/jumbo-chewy-chocolate-chip-cookies.png",
+    "ingredients": [
+      "2 1/4 Cup All-Purpose Flour",
+      "1 tsp Baking Soda",
+      "1 1/2 tsp Cornstarch",
+      "1/2 tsp Salt",
+      "3/4 cup Unsalted Butter, Melted",
+      "3/4 cup Packed Brown Sugar (Light or Dark)",
+      "1/2 cup Granulated Sugar",
+      "1 Large Egg + 1 Egg Yolk, Room Temp",
+      "2 tsp Vanilla Extract",
+      "1 1/4 cup Semi- Sweet Chocolate Chips or Chunks"
+    ],
+    "instructions": [
+      "Preheat oven to 325°",
+      "In large bow, whisk the flour, baking soda, cornstarch, and salt together. Set Aside",
+      "In a medium bowl, whisk melted butter, granulated sugar and brown sugar until smooth.",
+      "Whisk in egg, egg yolk and Vanilla, just until combined. Mixture will be thin.",
+      "Pour liquid mixture into dry mixture and mix with large spoon or spatula. Until a soft, thick and shiny dough forms.",
+      "Add chocolate chips.",
+      "Wrap Cookie dough in plastic wrap into a log about 2 - 3 inches in width. (2 inch for medium size cookie, 3 for XL cookies) and chill for 2 - 3 hours or overnight.",
+      "Line a large cookie sheet with parchment paper.",
+      "Cut cookie dough into 1/2 inch thick pieces. Form each cookie into a circle (if not round)",
+      "Place cookie dough 2 inches apart and place in preheated oven.",
+      "Cook for 13 - 14 minutes or until lightly brown. Cookies will look very soft, but will continue to cook while cooling.",
+      "Store in air tight containers for 1 week or eat immediately."
+    ],
+    "notes": "",
+    "createdAt": "2026-12-27T00:54:30.612Z",
+    "updatedAt": "2026-12-27T00:54:30.612Z"
+  },
+  {
     "id": "299c07a0-ca48-4375-8963-a422baabc088",
     "title": "White Chicken Chili",
     "category": "Dinner",
